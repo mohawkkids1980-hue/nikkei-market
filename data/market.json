@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-06T11:23:12+09:00",
+  "fetchedAt": "2026-12-07T11:35:58+09:00",
   "market": {
     "fearGreed": {
-      "value": 39.9,
+      "value": 39.8,
       "rating": "Fear",
       "date": "2026-12-04",
       "source": "CNN",
       "url": "https://www.cnn.com/markets/fear-and-greed",
-      "prev": 47.2
+      "prev": 47.1
     },
     "putCall": {
       "value": 0.91,
