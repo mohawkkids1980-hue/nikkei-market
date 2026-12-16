@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-16T00:27:44+09:00",
+  "fetchedAt": "2026-12-16T18:31:14+09:00",
   "market": {
     "fearGreed": {
-      "value": 23.6,
+      "value": 22.1,
       "rating": "Extreme Fear",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "CNN",
       "url": "https://www.cnn.com/markets/fear-and-greed",
-      "prev": 23.9
+      "prev": 22.1
     },
     "putCall": {
-      "value": 1.01,
+      "value": 1.04,
       "label": "Cboe Total Put/Call",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "Cboe",
       "url": "https://www.cboe.com/us/options/market_statistics/daily/",
-      "prev": 0.91
+      "prev": 1.01
     }
   }
 }
