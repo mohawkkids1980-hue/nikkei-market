@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T09:33:48+09:00",
+  "fetchedAt": "2026-12-20T08:54:10+09:00",
   "market": {
     "fearGreed": {
       "value": 40.4,
@@ -10,12 +10,12 @@
       "prev": 32.0
     },
     "putCall": {
-      "value": 0.73,
+      "value": 0.74,
       "label": "Cboe Total Put/Call",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Cboe",
       "url": "https://www.cboe.com/us/options/market_statistics/daily/",
-      "prev": 1.04
+      "prev": 0.73
     }
   }
 }
