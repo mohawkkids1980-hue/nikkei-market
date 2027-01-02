@@ -44,3 +44,4 @@ fetched_at,vix_date,vix,vix_change_pct,fg_date,fear_greed,fg_rating,pc_date,put_
 2026-12-30T10:53:35+09:00,,,,2026-12-29,49.2,Neutral,2026-12-28,0.85,Cboe Total Put/Call
 2026-12-31T10:44:31+09:00,,,,2026-12-30,44.4,Fear,2026-12-29,0.83,Cboe Total Put/Call
 2027-01-01T10:55:54+09:00,,,,2026-12-31,40.8,Fear,2026-12-30,0.98,Cboe Total Put/Call
+2027-01-02T11:00:06+09:00,,,,2027-01-01,40.7,Fear,2026-12-31,0.95,Cboe Total Put/Call
